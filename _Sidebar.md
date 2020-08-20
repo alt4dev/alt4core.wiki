@@ -1,0 +1,1 @@
+- [Home](https://github.com/alt4dev/alt4core/wiki)
