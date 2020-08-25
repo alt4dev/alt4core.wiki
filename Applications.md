@@ -17,5 +17,5 @@ The following is the structure of an Application document:
 - Created (time)
 
 
-## Related work
+### Related work
 - Issue [Applications Collection](https://github.com/alt4dev/alt4core/issues/4)
