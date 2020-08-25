@@ -15,3 +15,7 @@ The following is the structure of an Application document:
   - 1 Weekly
   - 2 Quarterly
 - Created (time)
+
+
+## Related work
+- Issue [Applications Collection](https://github.com/alt4dev/alt4core/issues/4)
