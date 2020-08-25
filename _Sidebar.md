@@ -1,3 +1,4 @@
 - **[Home](https://github.com/alt4dev/alt4core/wiki)**
 - **[Structure](https://github.com/alt4dev/alt4core/wiki/Strucutre)**
   - [Users](https://github.com/alt4dev/alt4core/wiki/Users)
+  - [Applications](https://github.com/alt4dev/alt4core/wiki/Applications)
