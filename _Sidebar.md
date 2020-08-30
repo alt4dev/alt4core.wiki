@@ -3,3 +3,4 @@
   - [Users](https://github.com/alt4dev/alt4core/wiki/Users)
   - [Applications](https://github.com/alt4dev/alt4core/wiki/Applications)
   - [ApplicationUsers](https://github.com/alt4dev/alt4core/wiki/ApplicationUsers)
+  - [ApplicationKeys](https://github.com/alt4dev/alt4core/wiki/Application-Keys)
