@@ -10,3 +10,5 @@ Applications are the entry point for any User and a User can have multiple appli
 ## [Application Users](https://github.com/alt4dev/alt4core/wiki/ApplicationUsers)
 Application Users is a collection acting as the link between a user and an application.
 
+## [Application Keys](https://github.com/alt4dev/alt4core/wiki/Application-Keys)
+Application Keys are used to generate tokens to authorize API/RPC calls
